@@ -1,3 +1,5 @@
+import { contactInfo } from "@/site_data/contact";
+
 export default function Footer() {
     return (
       <footer className="bg-[#FAEADD] flex flex-col items-center py-4 mt-10">
@@ -8,10 +10,9 @@ export default function Footer() {
           {/* Opening Hours */}
           <div className="openingHours text-center sm:text-left">
             <p className="font-semibold font-lemon">Opening Hours:</p>
-            <p className="font-kopik">Mon: Closed</p>
-            <p className="font-kopik">Tue-Fri: 7am-3pm</p>
-            <p className="font-kopik">Sat: 8am-2pm</p>
-            <p className="font-kopik">Sun: Closed</p>
+            {contactInfo.hours.map((line, i) => (
+              <p key={i} className="font-kopik">{line}</p>
+            ))}
           </div>
   
           {/* Logo & Social Icons Center Column */}

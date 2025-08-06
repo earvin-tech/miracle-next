@@ -1,13 +1,11 @@
 import Head from 'next/head'
 
 // Components
-import Header from '../components/Header'
 import HeroImage from '../components/HeroImage'
-import SiteIntro from '../components/Intro'
+import SiteIntro from '../components/SiteIntro'
 import Carousel from '../components/Carousel'
 import TextBreak from '../components/TextBreak'
 import Harlequin from '../components/Harlequin'
-import Footer from '../components/Footer'
 
 export default function Home() {
   return (
@@ -25,13 +23,11 @@ export default function Home() {
 
       {/* Main layout */}
       <div className="min-h-screen bg-white text-black font-kopik">
-        <Header />
         <HeroImage />
         <SiteIntro />
         <Carousel />
         <TextBreak />
         <Harlequin />
-        <Footer />
       </div>
     </>
   )

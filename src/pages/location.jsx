@@ -1,11 +1,8 @@
 import FadeInSection from "../components/FadeInSection";
-import Footer from "../components/Footer";
-import Header from "../components/Header";
 
 export default function Location() {
     return (
         <div>    
-            <Header />  
             <div className="w-full min-h-screen flex flex-col items-center justify-center px-4 py-16 mt-5">
                 <FadeInSection>
                     <h2 className="text-3xl font-bold font-lemon mb-4 text-center">Visit Us</h2>
@@ -44,7 +41,6 @@ export default function Location() {
                 *Street View below may still show the previous business — Miracle Café opened here in September 2024.*
                 </p>
             </div>
-            <Footer />
         </div>
     );
   }

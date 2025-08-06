@@ -1,6 +1,7 @@
 import '@/styles/globals.css'; // Use alias if configured, or relative path
 import Head from 'next/head';
 import ScrollToTop from '@/components/ScrollToTop';
+import Layout from '@/components/Layout';
 
 function App({ Component, pageProps }) {
   return (
@@ -12,7 +13,9 @@ function App({ Component, pageProps }) {
         <link rel="icon" href="/site_images/favicon_miracle.png" type="image/png" />
       </Head>
       <ScrollToTop />
-      <Component {...pageProps} />
+      <Layout>
+        <Component {...pageProps} />
+      </Layout>
     </>
   );
 }
