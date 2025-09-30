@@ -5,7 +5,7 @@ export default function({ children }) {
     return (
         <>
             <Header />
-            <main classname='pt-20'>{children}</main>
+            <main>{children}</main>
             <Footer />
         </>
     );

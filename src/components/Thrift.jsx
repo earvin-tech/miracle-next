@@ -7,11 +7,11 @@ const ThriftShopPage = () => {
       {/* Hero Section */}
       <FadeInSection>
         <section className="relative h-[60vh]">
-          <img
+          {/* <img
             src="/site_images/thrift_shop_hero.jpg"
             alt="Thrift Shop"
             className="w-full h-full object-cover"
-          />
+          /> */}
           <div className="absolute inset-0 bg-black bg-opacity-50 flex items-center justify-center">
             <h1 className="font-lemon text-white text-4xl md:text-6xl font-bold">Discover Unique Finds</h1>
           </div>
